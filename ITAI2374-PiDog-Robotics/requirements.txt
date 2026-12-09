@@ -1,0 +1,13 @@
+# ITAI 2374 PiDog projects - software requirements
+#
+# Hardware: SunFounder PiDog V2, Raspberry Pi 4 or 5, Robot HAT V5
+# OS:       Raspberry Pi OS 64-bit, Python 3
+#
+# The SunFounder libraries are not on PyPI. Install them from GitHub,
+# in this order, with L01_Setup/code/install.sh:
+#   robot-hat  (branch 2.5.x)   https://github.com/sunfounder/robot-hat
+#   vilib      (camera/vision)  https://github.com/sunfounder/vilib
+#   pidog                       https://github.com/sunfounder/pidog
+#
+# No other Python packages are needed. Scripts that use the speaker,
+# camera or servos must be run with sudo.
